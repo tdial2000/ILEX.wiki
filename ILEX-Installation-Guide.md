@@ -1,4 +1,3 @@
-# Welcome to the ILEX wiki!
 
 The following pages will help you install ILEX. There are a number of ways you can do so, here are just a handful.
 
