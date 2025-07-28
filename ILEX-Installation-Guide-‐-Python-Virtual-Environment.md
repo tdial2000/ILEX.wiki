@@ -2,11 +2,11 @@ To install ILEX, first clone the repo:
 
 `git clone https://github.com/tdial2000/ILEX.git -b <branch>`
 
-If you haven't got a python Virtual enviroment, you can make one simply using the following command OR the Conda enviroment equivelent:
+If you haven't got a python Virtual enviroment, you can make one simply using the following command:
 
 `python -m venv --system-site-packages <venv_filepath>/<venv_name>`
 
-Once the git repo is cloned, cd into the folder and run the following command in the case you are using a venv:
+Once the git repo is cloned, `cd` into the folder and run the following command in the case you are using a venv:
 
 `source install_ilex.sh`
 
