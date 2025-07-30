@@ -30,7 +30,13 @@ To stop the container, run `docker stop <container_name>`.
 
 To remove the container, run `docker rm <container_name>`.
 
-To remove the image, run `docker rmi <image_name>`.
+To remove the image, run `docker rmi <image_name>`. (you may need to add the -f option to force remove the image)
+
+# Plotting and displaying images in Docker container
+
+By default A Docker container will not have access to your host X server, meaning you will not be able to make interactive plots using `matplotlib` or open image files within the container using `display <image name>`. To solve this issue we need to do a few things.
+
+1. 
 
 # Notes
 A useful feature of docker is that any mounted filesystem is open, meaning that any file edited/added in the original filesystem will show up in the container, even when inside the container through an interactive shell.
