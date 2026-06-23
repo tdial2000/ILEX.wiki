@@ -8,5 +8,5 @@ The following pages will help you install ILEX. There are a number of ways you c
 3. Installing ILEX and using [Apptainer]()
 
 
-
-
+You can use ILEX without installing it, as long as you add the `./ILEX` path to your `PYTHONPATH` variable. Additionally, you should add
+the `./ILEX/scripts` directory to your `PATH` variable to make it easier to use the provided scripts.
