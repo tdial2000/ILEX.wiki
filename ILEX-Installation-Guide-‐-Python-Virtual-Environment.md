@@ -8,7 +8,9 @@ If you haven't got a python Virtual enviroment, you can make one simply using th
 
 Once the git repo is cloned, `cd` into the folder and run the following command in the case you are using a venv:
 
-`source install_ilex.sh`
+`pip install .`
+
+NOTE: Before running `pip install .` you can run `sh install_shrine.sh` to git clone the SHRINE code for DM Structure maximisation.
 
 To start using the new venv, source the `activate` script:
 
